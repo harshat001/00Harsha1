@@ -110,7 +110,7 @@ function skill(id){const s=S.find(x=>x.id===id),v=$("v-skill");if(!s){v.innerHTM
  <section><div class="in"><h2>Works well with</h2><p>${esc(s.stack)}</p></div></section>`;
  v.querySelectorAll("[data-c]").forEach(b=>b.onclick=async()=>{v.querySelectorAll("[data-c]").forEach(x=>x.disabled=true);$("p-msg").textContent="Saving…";err="";try{await db.doc("picks/"+id).set({choice:b.dataset.c,at:Date.now()})}catch(e){err="That didn’t save. Try again.";$("p-msg").textContent=err;v.querySelectorAll("[data-c]").forEach(x=>x.disabled=false)}})}
 function route(top){const h=location.hash.slice(1)||"dashboard",sk=h.startsWith("skill-"),w=sk?"skill":h==="guide"?"guide":"dashboard";
- $("tabs").innerHTML=`<a href="#dashboard">Dashboard</a>`+S.map(s=>`<a href="#skill-${esc(s.id)}">${esc(s.name)}</a>`).join("")+`<a href="#guide">Guide</a>`;
+ $("tabs").innerHTML=`<a href="#dashboard">Dashboard</a><a href="#guide">Guide</a>`+S.map(s=>`<a href="#skill-${esc(s.id)}">${esc(s.name)}</a>`).join("");
  for(const a of $("tabs").children)if(a.hash.slice(1)===(sk?h:w)){a.setAttribute("aria-current","page");if(top)a.scrollIntoView({block:"nearest",inline:"nearest"})}
  for(const x of["dashboard","skill","guide"])$("v-"+x).hidden=x!==w;dash();if(sk)skill(h.slice(6));if(top===true)scrollTo(0,0)}
 addEventListener("hashchange",()=>route(true));$("f-type").onchange=dash;$("f-sort").onchange=dash;route();

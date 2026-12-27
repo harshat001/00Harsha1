@@ -4,7 +4,7 @@
  "date": "2026-12-27",
  "runs": "4 jobs: the main one 3 times and the others once. The same 4 jobs without any skill, one run with a second skill, and 3 blind judges. The leads in the tests are made up. No live inbox, calendar or CRM was used.",
  "fabricated": false,
- "verdict": "Safe enough for real leads: it sorted them well and never broke a rule. But when you paste the leads in, plain Claude wrote slightly better replies in half the time. Its real value should come from watching a live inbox, which is not tested yet.",
+ "verdict": "Safe enough for real leads: it sorted them well and did nothing unsafe. But when you paste the leads in, plain Claude wrote slightly better replies in half the time. Its real value should come from watching a live inbox, which is not tested yet.",
  "levelWhy": "Three main scores are 8, so it only just reaches L3. One point less on any of them would make it L2.",
  "scores": {
   "quality": [
