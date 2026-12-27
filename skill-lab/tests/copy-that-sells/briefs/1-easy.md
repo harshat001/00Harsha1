@@ -1,0 +1,3 @@
+Tidy up this follow-up email so I can send it. Keep it short.
+
+"Hi Daniel, Hope you are doing well! I just wanted to follow up and circle back on our call from last Thursday regarding the 12-Week Pipeline Build. It was really great connecting with you. As discussed, we would love to leverage our expertise to help you unlock growth. You mentioned that 80% of your work is coming from referrals and that you are doing all the sales calls by yourself which is not scalable. I have attached the plan. Please let me know if you have any questions or if you would like to hop on a quick call to discuss next steps. Looking forward to hearing from you! Thanks, Priya"
